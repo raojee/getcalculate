@@ -1,22 +1,17 @@
-import { createFileRoute } from '@tanstack/react-router'
+import { createFileRoute, Link } from '@tanstack/react-router'
 import CalculusSolver from '../components/CalculusSolver'
 import FAQSection from '../components/ui/FAQSection'
 
 export const Route = createFileRoute('/calculus')({
   head: () => ({
     meta: [
-      { title: 'Calculus Solver & Derivative Calculator with Steps (Free)' },
+      { title: 'Calculus Solver — Free Step-by-Step Calculator | TheCalcPro' },
       {
         name: 'description',
         content:
-          'Free Calculus Solver & Derivative Calculator with Steps. Differentiate any function step by step using power, product, quotient, and chain rules with instant KaTeX working.',
+          'Free online Calculus Solver with step-by-step solutions for derivatives, definite integrals, and limits. Compute f′(x), ∫f(x)dx, and lim f(x) instantly in your browser.',
       },
-      {
-        name: 'keywords',
-        content:
-          'calculus solver, calculus calculator, derivative calculator with steps, step by step derivative calculator, differentiation calculator with steps, derivative solver, calculus solver pro, power rule calculator, chain rule calculator',
-      },
-      { property: 'og:title', content: 'Calculus Solver & Derivative Calculator with Steps (Free) | TheCalcPro' },
+      { property: 'og:title', content: 'Calculus Solver — Free Step-by-Step Calculator | TheCalcPro' },
       { property: 'og:url', content: 'https://thecalcpro.com/calculus' },
       { name: 'robots', content: 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1' },
     ],
@@ -106,13 +101,45 @@ function CalculusPage() {
 
       <div className="mb-8">
         <h1 className="text-3xl font-bold mb-2" style={{ color: 'var(--text-primary)' }}>
-          Calculus Solver &amp; Derivative Calculator with Steps
+          Calculus Solver — Step-by-Step Calculator
         </h1>
         <p className="text-sm" style={{ color: 'var(--text-secondary)' }}>
-          Free online calculus solver and step-by-step derivative calculator — enter any function f(x) to compute its symbolic derivative with full rule breakdowns.
+          Free online calculus solver for symbolic derivatives, definite integrals, and limits — enter any function f(x) to get instant step-by-step solutions.
         </p>
       </div>
       <CalculusSolver />
+
+      {/* Calculus Topic Cluster Links */}
+      <section aria-label="Related Calculus Solvers" className="mt-12">
+        <h2 className="text-lg font-bold mb-3" style={{ color: 'var(--text-primary)' }}>
+          Specialized Calculus Solvers
+        </h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
+          {[
+            { slug: 'derivative-calculator', title: 'Derivative Calculator', sub: 'Symbolic d/dx with rules' },
+            { slug: 'definite-integral-calculator', title: 'Definite Integral Solver', sub: 'Area under the curve ∫[a,b]' },
+            { slug: 'limit-calculator', title: 'Limit Calculator', sub: 'Two-sided & infinity limits' },
+            { slug: 'partial-derivative-calculator', title: 'Partial Derivative Solver', sub: 'Multivariable ∂f/∂x' },
+            { slug: 'critical-points-calculator', title: 'Critical Points Finder', sub: 'Local extrema & f′(x) = 0' },
+            { slug: 'inflection-points-calculator', title: 'Inflection Points Solver', sub: 'Concavity & f″(x) = 0' },
+          ].map(item => (
+            <Link
+              key={item.slug}
+              to="/solvers/$slug"
+              params={{ slug: item.slug }}
+              className="p-3.5 rounded-xl border transition-all hover:border-amber/40 group"
+              style={{ background: 'var(--bg-surface)', borderColor: 'var(--border)' }}
+            >
+              <div className="text-sm font-semibold group-hover:text-amber transition-colors" style={{ color: 'var(--text-primary)' }}>
+                {item.title}
+              </div>
+              <div className="text-xs mt-0.5" style={{ color: 'var(--text-muted)' }}>
+                {item.sub}
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
 
       {/* SEO Content Article */}
       <article className="mt-16 space-y-6" style={{ color: 'var(--text-secondary)' }}>

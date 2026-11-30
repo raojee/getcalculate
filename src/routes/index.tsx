@@ -9,8 +9,8 @@ import { solversData } from '../config/solversData'
 export const Route = createFileRoute('/')({
   head: () => ({
     meta: [
-      { title: 'TheCalcPro — Free Online Math & Calc Solver Pro Platform' },
-      { name: 'description', content: 'TheCalcPro (Calc Solver Pro) is a free all-in-one online math solver platform with step-by-step Calculus Solver, Algebra Solver, Scientific Calculator, and interactive graphing — 100% client-side.' },
+      { title: 'TheCalcPro — Free Online Math Solver & Calculator Platform' },
+      { name: 'description', content: 'TheCalcPro is a free all-in-one online math solver platform with step-by-step Calculus Solver, Algebra Solver, Scientific Calculator, and interactive graphing — 100% client-side.' },
     ],
   }),
   component: HomePage,
@@ -42,8 +42,8 @@ const TOOLS = [
   },
   {
     to: '/calculus',
-    label: 'Derivative Calculator with Steps',
-    desc: 'Compute derivatives, differentiation rules, integrals, and limits with step-by-step explanations.',
+    label: 'Calculus Solver & Derivatives',
+    desc: 'Free online calculus solver for derivatives, definite integrals, and limits with step-by-step explanations.',
     icon: (
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
         <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2" /><path d="M9 16c1-2 2-6 3-6s2 4 3 6" />

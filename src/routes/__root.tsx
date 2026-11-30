@@ -19,14 +19,13 @@ export const Route = createRootRoute({
     meta: [
       { charSet: 'utf-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      { title: 'TheCalcPro — Free Online Math & Calc Solver Pro Platform' },
+      { title: 'TheCalcPro — Free Online Math Solver & Calculator Platform' },
       {
         name: 'description',
         content:
-          'TheCalcPro (Calc Solver Pro) is a free all-in-one online math solver and calculator platform with Calculus Solver, Algebra Solver, Scientific Calculator, Graphing, Matrix & step-by-step solutions.',
+          'TheCalcPro is a free all-in-one online math solver and calculator platform with Calculus Solver, Algebra Solver, Scientific Calculator, Graphing, Matrix & step-by-step solutions.',
       },
-      { name: 'keywords', content: 'calc solver pro, solve calc pro, thecalcpro, calculus solver, algebra solver, scientific calculator online, graphing calculator, matrix calculator, math solver, online calculator' },
-      { property: 'og:title', content: 'TheCalcPro — Free Online Math & Calc Solver Pro Platform' },
+      { property: 'og:title', content: 'TheCalcPro — Free Online Math Solver & Calculator Platform' },
       { property: 'og:site_name', content: 'TheCalcPro' },
       { property: 'og:description', content: 'Free all-in-one math platform. Algebra, Calculus, Trigonometry, Graphing, Matrix and more with step-by-step solutions.' },
       { property: 'og:type', content: 'website' },
