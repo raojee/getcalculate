@@ -27,7 +27,9 @@ import { Route as CalculatorRouteImport } from './routes/calculator'
 import { Route as AlgebraRouteImport } from './routes/algebra'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as SolversSlugRouteImport } from './routes/solvers.$slug'
+import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 
 const TrigonometryRoute = TrigonometryRouteImport.update({
   id: '/trigonometry',
@@ -119,9 +121,19 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BlogIndexRoute = BlogIndexRouteImport.update({
+  id: '/blog/',
+  path: '/blog/',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SolversSlugRoute = SolversSlugRouteImport.update({
   id: '/solvers/$slug',
   path: '/solvers/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogSlugRoute = BlogSlugRouteImport.update({
+  id: '/blog/$slug',
+  path: '/blog/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -144,7 +156,9 @@ export interface FileRoutesByFullPath {
   '/statistics': typeof StatisticsRoute
   '/terms-of-service': typeof TermsOfServiceRoute
   '/trigonometry': typeof TrigonometryRoute
+  '/blog/$slug': typeof BlogSlugRoute
   '/solvers/$slug': typeof SolversSlugRoute
+  '/blog/': typeof BlogIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -165,7 +179,9 @@ export interface FileRoutesByTo {
   '/statistics': typeof StatisticsRoute
   '/terms-of-service': typeof TermsOfServiceRoute
   '/trigonometry': typeof TrigonometryRoute
+  '/blog/$slug': typeof BlogSlugRoute
   '/solvers/$slug': typeof SolversSlugRoute
+  '/blog': typeof BlogIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -187,7 +203,9 @@ export interface FileRoutesById {
   '/statistics': typeof StatisticsRoute
   '/terms-of-service': typeof TermsOfServiceRoute
   '/trigonometry': typeof TrigonometryRoute
+  '/blog/$slug': typeof BlogSlugRoute
   '/solvers/$slug': typeof SolversSlugRoute
+  '/blog/': typeof BlogIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -210,7 +228,9 @@ export interface FileRouteTypes {
     | '/statistics'
     | '/terms-of-service'
     | '/trigonometry'
+    | '/blog/$slug'
     | '/solvers/$slug'
+    | '/blog/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -231,7 +251,9 @@ export interface FileRouteTypes {
     | '/statistics'
     | '/terms-of-service'
     | '/trigonometry'
+    | '/blog/$slug'
     | '/solvers/$slug'
+    | '/blog'
   id:
     | '__root__'
     | '/'
@@ -252,7 +274,9 @@ export interface FileRouteTypes {
     | '/statistics'
     | '/terms-of-service'
     | '/trigonometry'
+    | '/blog/$slug'
     | '/solvers/$slug'
+    | '/blog/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -274,7 +298,9 @@ export interface RootRouteChildren {
   StatisticsRoute: typeof StatisticsRoute
   TermsOfServiceRoute: typeof TermsOfServiceRoute
   TrigonometryRoute: typeof TrigonometryRoute
+  BlogSlugRoute: typeof BlogSlugRoute
   SolversSlugRoute: typeof SolversSlugRoute
+  BlogIndexRoute: typeof BlogIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -405,11 +431,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog/': {
+      id: '/blog/'
+      path: '/blog'
+      fullPath: '/blog/'
+      preLoaderRoute: typeof BlogIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/solvers/$slug': {
       id: '/solvers/$slug'
       path: '/solvers/$slug'
       fullPath: '/solvers/$slug'
       preLoaderRoute: typeof SolversSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/$slug': {
+      id: '/blog/$slug'
+      path: '/blog/$slug'
+      fullPath: '/blog/$slug'
+      preLoaderRoute: typeof BlogSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -434,7 +474,9 @@ const rootRouteChildren: RootRouteChildren = {
   StatisticsRoute: StatisticsRoute,
   TermsOfServiceRoute: TermsOfServiceRoute,
   TrigonometryRoute: TrigonometryRoute,
+  BlogSlugRoute: BlogSlugRoute,
   SolversSlugRoute: SolversSlugRoute,
+  BlogIndexRoute: BlogIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

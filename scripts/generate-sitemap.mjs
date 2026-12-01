@@ -27,6 +27,7 @@ const CORE_ROUTES = [
   { path: '/converter', priority: '0.8', title: 'Unit Converter Online — Metric & Imperial', desc: 'Convert length, weight, temperature (°C/°F/K), volume, area, and speed.' },
   { path: '/percentage', priority: '0.8', title: 'Percentage Calculator Online — % Change & Difference', desc: 'Calculate percentage of a number, percentage change, percentage difference, and discounts.' },
   { path: '/probability', priority: '0.8', title: 'Probability Calculator — Combinations (nCr) & Permutations (nPr)', desc: 'Combinatorics solver for combinations, permutations, and factorials.' },
+  { path: '/blog', priority: '0.8', title: 'TheCalcPro Blog — Math, Calculus, Gaming & Finance Guides', desc: 'Step-by-step tutorials and formula guides for TheCalcPro calculators.' },
   { path: '/about', priority: '0.5', title: 'About TheCalcPro', desc: 'Mission, privacy-first architecture, and overview of TheCalcPro.' },
   { path: '/contact', priority: '0.5', title: 'Contact TheCalcPro', desc: 'Support and developer contact channel for TheCalcPro.' },
   { path: '/privacy-policy', priority: '0.3', title: 'Privacy Policy', desc: '100% client-side privacy policy and cookie disclosures.' },
@@ -56,7 +57,14 @@ try {
     s => `  <url><loc>${BASE_URL}/solvers/${s.slug}</loc><lastmod>${TODAY}</lastmod><priority>0.9</priority></url>`
   ).join('\n');
 
-  const finalSitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${coreXml}\n  <!-- pSEO Programmatic Routes -->\n${solverXml}\n</urlset>\n`;
+  const blogPath = path.resolve('src/config/blogData.ts');
+  const blogContent = fs.existsSync(blogPath) ? fs.readFileSync(blogPath, 'utf-8') : '';
+  const blogSlugs = [...blogContent.matchAll(/slug:\s*['"]([^'"]+)['"]/g)].map(m => m[1]);
+  const blogXml = blogSlugs.map(
+    slug => `  <url><loc>${BASE_URL}/blog/${slug}</loc><lastmod>${TODAY}</lastmod><priority>0.8</priority></url>`
+  ).join('\n');
+
+  const finalSitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${coreXml}\n  <!-- pSEO Programmatic Routes -->\n${solverXml}\n  <!-- Blog Articles -->\n${blogXml}\n</urlset>\n`;
   fs.writeFileSync(sitemapPath, finalSitemap);
 
   // 2. Write public/llms.txt for Generative Engine Optimization (GEO)

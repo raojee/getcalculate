@@ -18,6 +18,7 @@ const FOOTER_LINKS = {
     { label: 'Percentage', to: '/percentage' },
   ],
   Company: [
+    { label: 'Blog', to: '/blog' },
     { label: 'About', to: '/about' },
     { label: 'Contact', to: '/contact' },
     { label: 'Privacy Policy', to: '/privacy-policy' },

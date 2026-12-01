@@ -14,6 +14,7 @@
   <url><loc>https://thecalcpro.com/converter</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
   <url><loc>https://thecalcpro.com/percentage</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
   <url><loc>https://thecalcpro.com/probability</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thecalcpro.com/blog</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
   <url><loc>https://thecalcpro.com/about</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority></url>
   <url><loc>https://thecalcpro.com/contact</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority></url>
   <url><loc>https://thecalcpro.com/privacy-policy</loc><lastmod>2026-12-01</lastmod><priority>0.3</priority></url>
@@ -66,4 +67,11 @@
   <url><loc>https://thecalcpro.com/solvers/sleep-calculator</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
   <url><loc>https://thecalcpro.com/solvers/fire-calculator</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
   <url><loc>https://thecalcpro.com/solvers/dnd-5e-hp-calculator</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
+  <!-- Blog Articles -->
+  <url><loc>https://thecalcpro.com/blog/new-free-online-calculators-2026</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thecalcpro.com/blog/how-to-calculate-dnd-5e-hp</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thecalcpro.com/blog/calculus-solver-derivatives-integrals-limits-guide</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thecalcpro.com/blog/algebra-solver-linear-quadratic-rational-equations</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thecalcpro.com/blog/statistics-standard-deviation-rsd-t-test-guide</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thecalcpro.com/blog/percentage-difference-simple-interest-cone-volume-guide</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
 </urlset>

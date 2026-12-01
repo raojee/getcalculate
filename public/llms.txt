@@ -24,6 +24,7 @@
 - [Unit Converter Online — Metric & Imperial](https://thecalcpro.com/converter): Convert length, weight, temperature (°C/°F/K), volume, area, and speed.
 - [Percentage Calculator Online — % Change & Difference](https://thecalcpro.com/percentage): Calculate percentage of a number, percentage change, percentage difference, and discounts.
 - [Probability Calculator — Combinations (nCr) & Permutations (nPr)](https://thecalcpro.com/probability): Combinatorics solver for combinations, permutations, and factorials.
+- [TheCalcPro Blog — Math, Calculus, Gaming & Finance Guides](https://thecalcpro.com/blog): Step-by-step tutorials and formula guides for TheCalcPro calculators.
 - [About TheCalcPro](https://thecalcpro.com/about): Mission, privacy-first architecture, and overview of TheCalcPro.
 - [Contact TheCalcPro](https://thecalcpro.com/contact): Support and developer contact channel for TheCalcPro.
 - [Privacy Policy](https://thecalcpro.com/privacy-policy): 100% client-side privacy policy and cookie disclosures.

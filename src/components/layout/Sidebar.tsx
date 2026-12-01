@@ -92,6 +92,13 @@ const ShieldIcon = () => (
   </svg>
 )
 
+const BookIcon = () => (
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+  </svg>
+)
+
 const NAV_GROUPS = [
   {
     title: 'General',
@@ -152,6 +159,12 @@ const NAV_GROUPS = [
     title: 'Gaming & Tabletop',
     items: [
       { to: '/solvers/dnd-5e-hp-calculator', label: 'D&D 5e HP', icon: ShieldIcon },
+    ]
+  },
+  {
+    title: 'Resources',
+    items: [
+      { to: '/blog', label: 'Blog & Guides', icon: BookIcon },
     ]
   },
 ]
