@@ -86,6 +86,12 @@ const HeartIcon = () => (
   </svg>
 )
 
+const ShieldIcon = () => (
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+  </svg>
+)
+
 const NAV_GROUPS = [
   {
     title: 'General',
@@ -140,6 +146,12 @@ const NAV_GROUPS = [
     items: [
       { to: '/solvers/tdee-calculator', label: 'TDEE Calculator', icon: HeartIcon },
       { to: '/solvers/sleep-calculator', label: 'Sleep Time', icon: HeartIcon },
+    ]
+  },
+  {
+    title: 'Gaming & Tabletop',
+    items: [
+      { to: '/solvers/dnd-5e-hp-calculator', label: 'D&D 5e HP', icon: ShieldIcon },
     ]
   },
 ]

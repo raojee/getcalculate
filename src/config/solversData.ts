@@ -1631,5 +1631,41 @@ export const solversData: SolverConfig[] = [
       { title: 'Calculate FIRE Number', content: 'The engine multiplies your target income by 25 based on the 4% safe withdrawal rule.' },
       { title: 'Project Compound Growth', content: 'Review the year-by-year amortization table to find the exact year your balance crosses the FIRE target.' }
     ],
+  },
+  {
+    slug: 'dnd-5e-hp-calculator',
+    formula: 'Max HP = (Hit Die + CON) + Σ[(Avg/Roll + CON) + Feat Bonuses]',
+    title: 'D&D 5e HP Calculator',
+    subtitle: 'Hit Points, Multiclassing & Hit Dice Breakdown',
+    description: 'Calculate your D&D 5e character maximum hit points with fixed average, rolled, or true mean Hit Dice, multiclassing, CON modifier, Tough feat, and Hill Dwarf bonuses.',
+    overview: 'The D&D 5e HP Calculator computes exact maximum hit points using official 5th Edition Player’s Handbook rules. Level 1 always grants the maximum Hit Die value plus your Constitution modifier, while levels 2 and above use either the official fixed average ((Die ÷ 2) + 1), individual rolled dice, or the mathematical mean—always guaranteeing at least 1 HP gained per level before feat and lineage bonuses such as Tough (+2/level), Hill Dwarf Dwarven Toughness (+1/level), and Draconic Resilience (+1/Sorcerer level).',
+    intentKeywords: [
+      'dnd 5e hp calculator',
+      'd&d 5e hit points calculator',
+      '5e hp per level calculator',
+      'dnd multiclass hp calculator',
+      'tough feat hp calculator',
+      'dnd 5e average hp vs rolled hp'
+    ],
+    category: 'Gaming & Tabletop',
+    type: 'utility',
+    keywords: ['dnd 5e hp calculator', 'd&d 5e hit points', 'hit die calculator', 'multiclass hp', 'tough feat', 'constitution modifier'],
+    schema: {
+      name: 'TheCalcPro D&D 5e HP Calculator',
+      description: 'Calculate D&D 5e maximum hit points with multiclassing, fixed vs rolled Hit Dice, Constitution modifier, Tough feat, and level-by-level breakdown.',
+      category: 'GameApplication',
+    },
+    faqs: [
+      { question: 'How is HP calculated at level 1 in D&D 5e?', answer: 'At 1st level, your character gets the maximum possible roll on their class Hit Die plus their Constitution modifier (plus any racial or feat bonuses like Hill Dwarf or Tough). For example, a Fighter (d10) with 14 CON (+2) starts with 12 HP.' },
+      { question: 'What is the fixed average HP per level in 5e?', answer: 'In D&D 5e, taking the fixed value instead of rolling grants (Hit Die ÷ 2) + 1 plus your Constitution modifier: 4 for a d6, 5 for a d8, 6 for a d10, and 7 for a d12.' },
+      { question: 'How does multiclassing affect Hit Points in 5e?', answer: 'You only get maximum Hit Die HP at 1st character level (your starting class). Every subsequent level in any class—including the first level of a new multiclass—uses either the fixed average or a Hit Die roll for that class.' },
+      { question: 'What happens if my Constitution modifier is negative?', answer: 'Per official PHB errata, you always gain a minimum of 1 hit point from your Hit Die + Constitution modifier each time you gain a level, even if your CON penalty would otherwise reduce it to 0 or less.' }
+    ],
+    steps: [
+      { title: 'Choose Class & Level', content: 'Select your starting class (d6–d12 Hit Die) and level, and optionally add multiclass levels.' },
+      { title: 'Set Constitution Score', content: 'Enter your CON score (1–30) or click a modifier preset to apply CON HP per level.' },
+      { title: 'Pick HP Method', content: 'Switch between Fixed Average, Rolled Hit Dice (with Reroll All), or True Mean.' },
+      { title: 'Apply Feats & Review', content: 'Toggle Tough, Hill Dwarf, or Draconic Resilience and inspect the level-by-level table.' }
+    ],
   }
 ]

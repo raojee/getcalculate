@@ -206,6 +206,17 @@ const TOOLS = [
     ),
     tag: 'Health',
   },
+  {
+    to: '/solvers/dnd-5e-hp-calculator',
+    label: 'D&D 5e HP Calculator',
+    desc: 'Calculate D&D 5e max hit points with multiclassing, CON modifier, Tough feat, and level breakdown.',
+    icon: (
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+      </svg>
+    ),
+    tag: 'Gaming',
+  },
 ]
 
 const STATS = [

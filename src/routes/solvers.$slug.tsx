@@ -20,6 +20,7 @@ import CashOnCashCalculator from '../components/CashOnCashCalculator'
 import TDEECalculator from '../components/TDEECalculator'
 import SleepCalculator from '../components/SleepCalculator'
 import FIRECalculator from '../components/FIRECalculator'
+import Dnd5eHpCalculator from '../components/Dnd5eHpCalculator'
 
 export const Route = createFileRoute('/solvers/$slug')({
   loader: ({ params }) => {
@@ -127,6 +128,7 @@ function SolverPageComponent() {
             case 'tdee-calculator':           return <TDEECalculator />
             case 'sleep-calculator':          return <SleepCalculator />
             case 'fire-calculator':           return <FIRECalculator />
+            case 'dnd-5e-hp-calculator':      return <Dnd5eHpCalculator />
             default: return null
           }
         }
