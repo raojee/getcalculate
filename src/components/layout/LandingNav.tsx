@@ -23,6 +23,7 @@ const MoonIcon = () => (
 const NAV_LINKS = [
   { label: 'Features', href: '#features' },
   { label: 'Solvers', href: '#solvers' },
+  { label: 'Blog', to: '/blog' },
   { label: 'FAQ', href: '#faq' },
   { label: 'Contact', to: '/contact' },
 ]
