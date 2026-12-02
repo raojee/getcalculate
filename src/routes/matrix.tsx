@@ -9,7 +9,7 @@ export const Route = createFileRoute('/matrix')({
       {
         name: 'description',
         content:
-          'Free Matrix Calculator Online & Matrix Math Calculator. Compute matrix multiplication, addition, subtraction, determinant, and inverse for 2×2 and 3×3 matrices step by step.',
+          'Free online matrix calculator. Multiply, add and subtract matrices, and find the determinant and inverse of 2×2 and 3×3 matrices step by step.',
       },
       {
         name: 'keywords',
@@ -17,6 +17,9 @@ export const Route = createFileRoute('/matrix')({
           'matrix calculator, matrix math calculator, matrices calculator, matrix online calculator, matrix operation calculator, matrix finder, calculator for matrices, calculator matrix, matrix calculation, determinant calculator, matrix inverse',
       },
       { property: 'og:title', content: 'Matrix Calculator Online (Free) — Matrix Math & Matrices Solver | TheCalcPro' },
+      { property: 'og:description', content: 'Free online matrix calculator. Multiply, add and subtract matrices, and find the determinant and inverse of 2×2 and 3×3 matrices step by step.' },
+      { name: 'twitter:title', content: 'Matrix Calculator Online (Free) — Matrix Math & Matrices Solver | TheCalcPro' },
+      { name: 'twitter:description', content: 'Free online matrix calculator. Multiply, add and subtract matrices, and find the determinant and inverse of 2×2 and 3×3 matrices step by step.' },
       { property: 'og:url', content: 'https://thecalcpro.com/matrix' },
       { name: 'robots', content: 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1' },
     ],

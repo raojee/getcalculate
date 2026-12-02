@@ -9,7 +9,7 @@ export const Route = createFileRoute('/percentage')({
       {
         name: 'description',
         content:
-          'Free Percentage Calculator Online. Instantly find what percent one number is of another, calculate percentage increase/decrease, percentage difference, and discounts.',
+          'Free percentage calculator. Find what percent one number is of another, plus percentage increase/decrease, percentage difference and discounts.',
       },
       {
         name: 'keywords',
@@ -17,6 +17,9 @@ export const Route = createFileRoute('/percentage')({
           'percentage calculator, percentage calculator online, percent change calculator, percentage difference calculator, discount calculator, tax calculator, what percent of calculator',
       },
       { property: 'og:title', content: 'Percentage Calculator Online (Free) — % Change & Difference | TheCalcPro' },
+      { property: 'og:description', content: 'Free percentage calculator. Find what percent one number is of another, plus percentage increase/decrease, percentage difference and discounts.' },
+      { name: 'twitter:title', content: 'Percentage Calculator Online (Free) — % Change & Difference | TheCalcPro' },
+      { name: 'twitter:description', content: 'Free percentage calculator. Find what percent one number is of another, plus percentage increase/decrease, percentage difference and discounts.' },
       { property: 'og:url', content: 'https://thecalcpro.com/percentage' },
       { name: 'robots', content: 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1' },
     ],

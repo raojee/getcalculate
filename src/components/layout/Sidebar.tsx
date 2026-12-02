@@ -123,6 +123,7 @@ const NAV_GROUPS = [
       { to: '/grapher', label: 'Graph Plotter', icon: ChartIcon },
       { to: '/statistics', label: 'Statistics', icon: BarIcon },
       { to: '/matrix', label: 'Matrix Calc', icon: GridIcon },
+      { to: '/probability', label: 'Probability (nCr/nPr)', icon: BarIcon },
     ]
   },
   {

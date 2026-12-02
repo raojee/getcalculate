@@ -9,9 +9,12 @@ export const Route = createFileRoute('/calculus')({
       {
         name: 'description',
         content:
-          'Free online Calculus Solver with step-by-step solutions for derivatives, definite integrals, and limits. Compute f′(x), ∫f(x)dx, and lim f(x) instantly in your browser.',
+          'Free online Calculus Solver with step-by-step solutions for derivatives, definite integrals and limits. Get instant results right in your browser.',
       },
       { property: 'og:title', content: 'Calculus Solver — Free Step-by-Step Calculator | TheCalcPro' },
+      { property: 'og:description', content: 'Free online Calculus Solver with step-by-step solutions for derivatives, definite integrals and limits. Get instant results right in your browser.' },
+      { name: 'twitter:title', content: 'Calculus Solver — Free Step-by-Step Calculator | TheCalcPro' },
+      { name: 'twitter:description', content: 'Free online Calculus Solver with step-by-step solutions for derivatives, definite integrals and limits. Get instant results right in your browser.' },
       { property: 'og:url', content: 'https://thecalcpro.com/calculus' },
       { name: 'robots', content: 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1' },
     ],

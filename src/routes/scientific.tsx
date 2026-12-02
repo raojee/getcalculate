@@ -9,7 +9,7 @@ export const Route = createFileRoute('/scientific')({
       {
         name: 'description',
         content:
-          'Free Scientific Calculator Online — our online scientific calculator & science calculator includes history tape, sin/cos/tan (DEG & RAD), logs (ln, log), exponents & keyboard support.',
+          'Free online scientific calculator with history tape, sin/cos/tan in DEG & RAD, logarithms (ln, log), exponents and full keyboard support.',
       },
       {
         name: 'keywords',

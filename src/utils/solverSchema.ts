@@ -93,7 +93,9 @@ export function buildSolverSchema(solver: SolverConfig, opts: { hasEngine?: bool
     ...(solver.overview ? { abstract: solver.overview } : {}),
     keywords: [...solver.keywords, ...(solver.intentKeywords ?? [])].join(', '),
     inLanguage: 'en',
-    image: `${SITE}/icons/icon-512.png`,
+    image: `${SITE}/og-image.jpg`,
+    datePublished: '2026-01-15',
+    dateModified: '2026-12-01',
     applicationCategory: applicationCategory(solver),
     applicationSubCategory: solver.category,
     operatingSystem: 'Windows, macOS, Linux, Android, iOS, ChromeOS',
@@ -112,6 +114,7 @@ export function buildSolverSchema(solver: SolverConfig, opts: { hasEngine?: bool
       priceCurrency: 'USD',
       availability: 'https://schema.org/InStock',
     },
+    author: { '@id': ORG_ID },
     publisher: { '@id': ORG_ID },
     creator: { '@id': ORG_ID },
     mainEntityOfPage: { '@id': `${url}#webpage` },
@@ -150,6 +153,9 @@ export function buildSolverSchema(solver: SolverConfig, opts: { hasEngine?: bool
       name: solver.title,
       description: solver.description,
       inLanguage: 'en',
+      datePublished: '2026-01-15',
+      dateModified: '2026-12-01',
+      author: { '@id': ORG_ID },
       isPartOf: { '@id': WEBSITE_ID },
       publisher: { '@id': ORG_ID },
       breadcrumb: { '@id': `${url}#breadcrumb` },
@@ -166,22 +172,6 @@ export function buildSolverSchema(solver: SolverConfig, opts: { hasEngine?: bool
       ],
     },
   ]
-
-  if (hasEngine && solver.steps.length > 0) {
-    graph.push({
-      '@type': 'HowTo',
-      '@id': `${url}#howto`,
-      name: `How to use the ${solver.title}`,
-      description: solver.description,
-      tool: { '@type': 'HowToTool', name: solver.title },
-      step: solver.steps.map((s, i) => ({
-        '@type': 'HowToStep',
-        position: i + 1,
-        name: s.title,
-        text: s.content,
-      })),
-    })
-  }
 
   return { '@context': 'https://schema.org', '@graph': graph }
 }

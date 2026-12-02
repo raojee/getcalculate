@@ -1,0 +1,355 @@
+# TheCalcPro — Complete Technical Reference & Formula Directory (llms-full.txt)
+
+Last Updated: 2026-12-02
+Canonical Root: https://thecalcpro.com
+Concise Index: https://thecalcpro.com/llms.txt
+XML Sitemap: https://thecalcpro.com/sitemap.xml
+
+## Overview & Verification Methodology
+TheCalcPro executes symbolic algebra, calculus differentiation, numerical integration, matrix algebra, statistical inference, and engineering/finance formulas locally in the browser using deterministic JavaScript/TypeScript engines and mathjs AST evaluation.
+All user inputs remain strictly in browser memory; zero equations or datasets are transmitted to external servers.
+
+## 1. Core Interactive Hubs
+### TheCalcPro — Free Online Math & Calc Solver Pro Platform
+- URL: https://thecalcpro.com/
+- Summary: All-in-one client-side math solver, graphing calculator, and engineering toolkit.
+
+### Scientific Calculator Online
+- URL: https://thecalcpro.com/scientific
+- Summary: Full-screen scientific calculator with history tape, DEG/RAD trigonometry, logarithms, exponents, and factorials.
+
+### Algebra Solver & Quadratic Discriminant Calculator
+- URL: https://thecalcpro.com/algebra
+- Summary: Step-by-step linear and quadratic equation solver with discriminant (D = b² − 4ac) analysis.
+
+### Calculus Solver & Derivative Calculator with Steps
+- URL: https://thecalcpro.com/calculus
+- Summary: Symbolic differentiation calculator using power, product, quotient, and chain rules.
+
+### Graphing Calculator Online & Function Plotter
+- URL: https://thecalcpro.com/grapher
+- Summary: Interactive 2D multi-function graph plotter with discontinuity and asymptote detection.
+
+### Mean, Median, Mode & Standard Deviation Calculator
+- URL: https://thecalcpro.com/statistics
+- Summary: Descriptive statistics calculator with Excel paste, sample/population variance, and frequency charts.
+
+### Volume & Geometry Calculator — 3D Solids & Area
+- URL: https://thecalcpro.com/geometry
+- Summary: Sphere, cylinder, tube/pipe, cone, capsule, and 2D/3D geometric solids calculator.
+
+### Matrix Calculator Online — 2×2 & 3×3 Matrices
+- URL: https://thecalcpro.com/matrix
+- Summary: Matrix multiplication, addition, subtraction, determinant, and inverse solver.
+
+### System of Equations Solver
+- URL: https://thecalcpro.com/equations
+- Summary: Solve 2×2 and 3×3 simultaneous linear equations step by step.
+
+### Trigonometry Calculator Online — Sin, Cos, Tan
+- URL: https://thecalcpro.com/trigonometry
+- Summary: Trigonometric and inverse trig ratios in degrees or radians with unit circle reference.
+
+### Online Calculator & PEMDAS Math Solver
+- URL: https://thecalcpro.com/calculator
+- Summary: Standard arithmetic and PEMDAS calculator with keyboard shortcuts and history.
+
+### Unit Converter Online — Metric & Imperial
+- URL: https://thecalcpro.com/converter
+- Summary: Convert length, weight, temperature (°C/°F/K), volume, area, and speed.
+
+### Percentage Calculator Online — % Change & Difference
+- URL: https://thecalcpro.com/percentage
+- Summary: Calculate percentage of a number, percentage change, percentage difference, and discounts.
+
+### Probability Calculator — Combinations (nCr) & Permutations (nPr)
+- URL: https://thecalcpro.com/probability
+- Summary: Combinatorics solver for combinations, permutations, and factorials.
+
+### TheCalcPro Blog — Math, Calculus, Gaming & Finance Guides
+- URL: https://thecalcpro.com/blog
+- Summary: Step-by-step tutorials and formula guides for TheCalcPro calculators.
+
+### About TheCalcPro
+- URL: https://thecalcpro.com/about
+- Summary: Mission, verification methodology, privacy-first architecture, and overview of TheCalcPro.
+
+### Contact TheCalcPro
+- URL: https://thecalcpro.com/contact
+- Summary: Support, bug reports, and calculator request channel for TheCalcPro.
+
+### Privacy Policy
+- URL: https://thecalcpro.com/privacy-policy
+- Summary: 100% client-side privacy policy and cookie disclosures.
+
+### Terms of Service
+- URL: https://thecalcpro.com/terms-of-service
+- Summary: Terms of use and educational disclaimers.
+
+## 2. Specialized Solvers & Verified Equations
+### Quadratic Equation Solver (Algebra)
+- URL: https://thecalcpro.com/solvers/quadratic-equation-solver
+- Subtitle: Solve ax² + bx + c = 0 instantly
+- Core Formula: `x = (−b ± √(b² − 4ac)) / 2a`
+- Description: Find roots using the quadratic formula with step-by-step discriminant analysis and vertex calculation.
+### Cylinder Volume Calculator (Geometry)
+- URL: https://thecalcpro.com/solvers/cylinder-volume-calculator
+- Subtitle: Calculate volume and surface area of cylinders
+- Core Formula: `V = πr²h`
+- Description: Enter radius and height to compute high-precision geometric metrics for any cylindrical object.
+### Standard Deviation Solver (Statistics)
+- URL: https://thecalcpro.com/solvers/standard-deviation-calculator
+- Subtitle: Analyze dataset variability and spread
+- Core Formula: `σ = √(Σ(xᵢ − μ)² / N)`
+- Description: Compute population and sample standard deviation, variance, and mean for any numeric dataset.
+### Derivative Calculator (Calculus)
+- URL: https://thecalcpro.com/solvers/derivative-calculator
+- Subtitle: Compute derivatives of any function instantly
+- Core Formula: `d/dx [xⁿ] = n·xⁿ⁻¹ (with product, quotient and chain rules)`
+- Description: Calculate derivatives using the power rule, chain rule, product rule, and quotient rule with complete step-by-step differentiation analysis.
+### Triangle Area Calculator (Geometry)
+- URL: https://thecalcpro.com/solvers/triangle-area-calculator
+- Subtitle: Compute triangle area from base, height, or all three sides
+- Core Formula: `A = ½ × b × h  |  Heron: A = √(s(s−a)(s−b)(s−c))`
+- Description: Calculate the area of any triangle using base-height, Heron's formula, or trigonometric methods with full step-by-step working.
+### Sphere Volume Calculator (Geometry)
+- URL: https://thecalcpro.com/solvers/sphere-volume-calculator
+- Subtitle: Volume and surface area of any sphere
+- Core Formula: `V = (4/3)πr³`
+- Description: Enter the radius to instantly compute sphere volume (4/3 πr³) and surface area (4πr²) with unit conversion support.
+### Cone Volume Calculator (Geometry)
+- URL: https://thecalcpro.com/solvers/cone-volume-calculator
+- Subtitle: Volume, slant height, and surface area of cones
+- Core Formula: `V = (1/3)πr²h`
+- Description: Calculate the volume, lateral surface area, and slant height of any right circular cone from radius and height.
+### Sector Area Calculator (Geometry)
+- URL: https://thecalcpro.com/solvers/sector-area-calculator
+- Subtitle: Area and arc length of any circle sector
+- Core Formula: `A = (θ/360°) × πr²  |  A = ½r²θ (rad)`
+- Description: Compute the area of a sector and its arc length from radius and central angle in degrees or radians.
+### Z-Score Calculator (Statistics)
+- URL: https://thecalcpro.com/solvers/z-score-calculator
+- Subtitle: Standardise any data point against its distribution
+- Core Formula: `z = (x − μ) / σ`
+- Description: Calculate the z-score, percentile rank, and probability for any value given the population mean and standard deviation.
+### Confidence Interval Calculator (Statistics)
+- URL: https://thecalcpro.com/solvers/confidence-interval-calculator
+- Subtitle: Compute 90%, 95%, or 99% confidence intervals
+- Core Formula: `CI = x̄ ± z × (s / √n)`
+- Description: Enter sample mean, standard deviation, and sample size to get the confidence interval for any significance level.
+### Linear Equation Solver (Algebra)
+- URL: https://thecalcpro.com/solvers/linear-equation-solver
+- Subtitle: Solve any single-variable linear equation
+- Core Formula: `ax + b = c  →  x = (c − b) / a`
+- Description: Solve equations of the form ax + b = c step by step, with support for fractions, decimals, and negative coefficients.
+### Compound Interest Calculator (Algebra)
+- URL: https://thecalcpro.com/solvers/compound-interest-calculator
+- Subtitle: Model investment growth with compound interest
+- Core Formula: `A = P(1 + r/n)^(nt)`
+- Description: Calculate final amount, total interest earned, and year-by-year growth using the compound interest formula A = P(1 + r/n)^(nt).
+### Definite Integral Calculator (Calculus)
+- URL: https://thecalcpro.com/solvers/definite-integral-calculator
+- Subtitle: Evaluate definite integrals with bounds
+- Core Formula: `∫[a,b] f(x) dx = F(b) − F(a)`
+- Description: Compute the definite integral of a function over a closed interval [a, b] using the Fundamental Theorem of Calculus.
+### Percentage Difference Calculator (Algebra)
+- URL: https://thecalcpro.com/solvers/percentage-difference-calculator
+- Subtitle: Find the % difference between two values
+- Core Formula: `% Diff = |A − B| / ((A + B) / 2) × 100%`
+- Description: Calculate the absolute percentage difference between two numbers and distinguish it from percentage change.
+### Trapezoid & Trapezium Area Calculator (Geometry)
+- URL: https://thecalcpro.com/solvers/trapezoid-area-calculator
+- Subtitle: Area of any trapezoid from parallel sides and height
+- Core Formula: `A = ½(a + b)h`
+- Description: Compute the area of a trapezoid (trapezium) using A = ½(a+b)h, plus perimeter, midsegment, and diagonal lengths.
+### Rectangular Prism Volume Calculator (Geometry)
+- URL: https://thecalcpro.com/solvers/rectangular-prism-volume-calculator
+- Subtitle: Volume and surface area of any box or cuboid
+- Core Formula: `V = l × w × h  |  SA = 2(lw + lh + wh)`
+- Description: Enter length, width, and height to compute volume, total surface area, and diagonal of a rectangular prism.
+### Pyramid Volume Calculator (Geometry)
+- URL: https://thecalcpro.com/solvers/pyramid-volume-calculator
+- Subtitle: Volume and surface area of square and rectangular pyramids
+- Core Formula: `V = (1/3) × B × h`
+- Description: Compute pyramid volume using V = ⅓Bh and lateral surface area for any square or rectangular base pyramid.
+### Mean, Median & Mode Calculator (Statistics)
+- URL: https://thecalcpro.com/solvers/mean-median-mode-calculator
+- Subtitle: All three central tendency measures from one dataset
+- Core Formula: `Mean = Σxᵢ/N, Median = middle value, Mode = most frequent`
+- Description: Free Mean, Median, Mode & Central Tendency Calculator. Find the mean, median, mode, and range of any dataset with a sorted list and frequency table.
+### System of Linear Equations Solver (Algebra)
+- URL: https://thecalcpro.com/solvers/system-of-equations-solver
+- Subtitle: Solve 2×2 and 3×3 linear systems
+- Core Formula: `a₁x + b₁y = c₁, a₂x + b₂y = c₂  (x = Dₓ/D, y = Dᵧ/D)`
+- Description: Solve systems of 2 or 3 linear equations using substitution, elimination, or Cramer's Rule with step-by-step output.
+### Logarithm Calculator (Algebra)
+- URL: https://thecalcpro.com/solvers/logarithm-calculator
+- Subtitle: Evaluate log, ln, and log base n of any number
+- Core Formula: `log_b(x) = y  ⇔  bʸ = x  |  log_b(x) = ln(x) / ln(b)`
+- Description: Calculate common log (base 10), natural log (base e), and custom base logarithms with change-of-base working shown.
+### Limit Calculator (Calculus)
+- URL: https://thecalcpro.com/solvers/limit-calculator
+- Subtitle: Evaluate limits as x approaches any value or infinity
+- Core Formula: `lim(x→c) f(x) = L`
+- Description: Compute one-sided and two-sided limits, detect indeterminate forms, and apply L'Hôpital's rule automatically.
+### Percentage Change Calculator (Algebra)
+- URL: https://thecalcpro.com/solvers/percentage-change-calculator
+- Subtitle: Calculate % increase or decrease between two values
+- Core Formula: `% Change = ((New − Old) / |Old|) × 100%`
+- Description: Find the percentage increase or decrease from an original value to a new value, with reverse calculation support.
+### Simple Interest Calculator (Algebra)
+- URL: https://thecalcpro.com/solvers/simple-interest-calculator
+- Subtitle: Compute interest, final amount, rate, or time
+- Core Formula: `I = P × r × t`
+- Description: Solve for any variable in the simple interest formula I = Prt — find interest earned, principal, rate, or duration.
+### Exponent Calculator (Algebra)
+- URL: https://thecalcpro.com/solvers/exponent-calculator
+- Subtitle: Evaluate powers, roots, and scientific notation
+- Core Formula: `xⁿ  |  x⁻ⁿ = 1/xⁿ  |  x^(p/q) = ᵍ√(xᵖ)`
+- Description: Calculate any base raised to any exponent — including negative, fractional, and decimal exponents — with law-of-exponents working.
+### Polynomial Factoring Calculator (Algebra)
+- URL: https://thecalcpro.com/solvers/polynomial-factoring-calculator
+- Subtitle: Factor polynomials step-by-step
+- Core Formula: `a² − b² = (a − b)(a + b)  |  ax² + bx + c = a(x − r₁)(x − r₂)`
+- Description: Find the greatest common factor (GCF), factor trinomials, and use difference of squares to fully factor any polynomial.
+### Quadratic Discriminant Calculator (Algebra)
+- URL: https://thecalcpro.com/solvers/quadratic-discriminant-calculator
+- Subtitle: Determine the nature of roots for any quadratic
+- Core Formula: `D = b² − 4ac`
+- Description: Calculate the discriminant (b² - 4ac) to determine if a quadratic equation has real, repeated, or complex roots.
+### T-Test Calculator (Student\ (Statistics)
+- URL: https://thecalcpro.com/solvers/t-test-calculator
+- Subtitle: Perform one-sample or two-sample t-tests
+- Core Formula: `t = (x̄₁ − x̄₂) / √(s₁²/n₁ + s₂²/n₂)`
+- Description: Free Student's T-Test Calculator Online. Calculate the t-statistic, degrees of freedom, and p-value to determine statistical significance between sample means.
+### RSD & Relative Standard Deviation Calculator (Statistics)
+- URL: https://thecalcpro.com/solvers/relative-standard-deviation-calculator
+- Subtitle: Compute the coefficient of variation (%RSD)
+- Core Formula: `RSD = (s / |x̄|) × 100%`
+- Description: Free RSD Calculator Online (Relative Standard Deviation & Coefficient of Variation). Compute RSD = (s / x̄) × 100% step by step from any dataset.
+### Partial Derivative Calculator (Calculus)
+- URL: https://thecalcpro.com/solvers/partial-derivative-calculator
+- Subtitle: Compute partial derivatives of multivariable functions
+- Core Formula: `∂f/∂x = lim(h→0) [f(x+h, y) − f(x, y)] / h`
+- Description: Find the first and second-order partial derivatives of functions with two or more variables, treating other variables as constants.
+### Inflection Points Calculator (Calculus)
+- URL: https://thecalcpro.com/solvers/inflection-points-calculator
+- Subtitle: Find points where the concavity changes
+- Core Formula: `d²f/dx² = 0 with concavity sign change`
+- Description: Determine the inflection points of a curve by finding where the second derivative equals zero or is undefined.
+### Triangular Prism Surface Area Calculator (Geometry)
+- URL: https://thecalcpro.com/solvers/surface-area-triangular-prism
+- Subtitle: Calculate total area of a prism with triangular bases
+- Core Formula: `SA = b×h + (s₁ + s₂ + s₃)×L`
+- Description: Compute the total surface area and volume of a triangular prism using base lengths, heights, and prism length.
+### Oblique Cylinder Volume Calculator (Geometry)
+- URL: https://thecalcpro.com/solvers/volume-oblique-cylinder
+- Subtitle: Calculate volume and area of slanted cylinders
+- Core Formula: `V = πr²h (Cavalieri Principle)`
+- Description: Compute the volume and surface area of an oblique (slanted) cylinder given radius, perpendicular height, and slant angle.
+### Matrix Inverse Calculator (Matrix)
+- URL: https://thecalcpro.com/solvers/matrix-inverse-calculator
+- Subtitle: Find the inverse of 2x2, 3x3, and larger matrices
+- Core Formula: `A⁻¹ = (1 / det(A)) × adj(A)`
+- Description: Calculate the inverse of a square matrix using the adjugate method or Gaussian elimination with step-by-step matrix row operations.
+### Eigenvalue Calculator (Matrix)
+- URL: https://thecalcpro.com/solvers/eigenvalue-calculator
+- Subtitle: Find eigenvalues and eigenvectors for matrices
+- Core Formula: `det(A − λI) = 0`
+- Description: Compute the characteristic polynomial, eigenvalues, and eigenvectors of square matrices for linear algebra analysis.
+### Probability Distribution Calculator (Statistics)
+- URL: https://thecalcpro.com/solvers/probability-distribution-calculator
+- Subtitle: Normal, Binomial, and Poisson probability metrics
+- Core Formula: `Binomial: P(X=k) = C(n,k)pᵏ(1−p)ⁿ⁻ᵏ  |  Poisson: P(X=k) = (λᵏe⁻λ)/k!`
+- Description: Calculate probabilities, expected values, and variances for standard discrete and continuous probability distributions.
+### Rational Equation Solver (Algebra)
+- URL: https://thecalcpro.com/solvers/rational-equation-solver
+- Subtitle: Solve equations containing fractions with variables
+- Core Formula: `P(x) / Q(x) = R(x) / S(x),  Q(x), S(x) ≠ 0`
+- Description: Solve rational equations by finding the least common denominator, eliminating fractions, and checking for extraneous solutions.
+### Absolute Value Equation Solver (Algebra)
+- URL: https://thecalcpro.com/solvers/absolute-value-equation-solver
+- Subtitle: Solve equations involving absolute values
+- Core Formula: `|ax + b| = c  ⇒  ax + b = c  or  ax + b = −c`
+- Description: Solve equations of the form |ax + b| = c by breaking them into two separate equations and finding all possible solutions.
+### Simpson\ (Calculus)
+- URL: https://thecalcpro.com/solvers/simpsons-rule-calculator
+- Subtitle: Approximate definite integrals numerically
+- Core Formula: `∫[a,b] f(x)dx ≈ (Δx/3)[f(x₀) + 4f(x₁) + 2f(x₂) + … + f(xₙ)]`
+- Description: Use Simpson's 1/3 Rule or the Trapezoidal Rule to approximate the area under a curve using numerical integration techniques.
+### Critical Points Calculator (Calculus)
+- URL: https://thecalcpro.com/solvers/critical-points-calculator
+- Subtitle: Find local maxima, minima, and saddle points
+- Core Formula: `df/dx = 0 or undefined`
+- Description: Determine the critical points of a function by finding where the first derivative is zero or undefined, and classify them using the first derivative test.
+### Solar Panel Calculator (Energy)
+- URL: https://thecalcpro.com/solvers/solar-panel-calculator
+- Subtitle: Estimate system size, savings, and payback period
+- Core Formula: `System kW = Daily kWh / (Peak Sun Hours × 0.80)`
+- Description: Calculate solar panel system size (kW), annual kWh production, 25-year lifecycle savings, and payback period using real irradiance and efficiency coefficients.
+### Electric Load Calculator (Engineering)
+- URL: https://thecalcpro.com/solvers/electric-load-calculator
+- Subtitle: NEC demand-factor electrical load analysis
+- Core Formula: `Total Amps = NEC Demand VA / Voltage (240V)`
+- Description: Calculate total electrical load in watts and amperes using NEC Article 220 demand factors for general lighting, HVAC, small appliances, and large loads.
+### Concrete Slab Calculator (Construction)
+- URL: https://thecalcpro.com/solvers/concrete-slab-calculator
+- Subtitle: Cubic yards, bags, and cost for any concrete pour
+- Core Formula: `Cubic Yards = (L × W × Thickness_ft) / 27 × 1.10`
+- Description: Calculate concrete volume in cubic yards and cubic feet, number of 60 lb or 80 lb bags required, and total material cost for slabs, footings, and columns.
+### Cash-on-Cash Return Calculator (Finance)
+- URL: https://thecalcpro.com/solvers/cash-on-cash-calculator
+- Subtitle: Analyze rental property investment yield
+- Core Formula: `CoC Return = (Annual Pre-Tax Cash Flow / Total Cash Invested) × 100%`
+- Description: Calculate cash-on-cash return, net operating income (NOI), cap rate, and annual cash flow for rental properties using actual cash invested and pre-tax income.
+### TDEE Calculator (Health)
+- URL: https://thecalcpro.com/solvers/tdee-calculator
+- Subtitle: Total Daily Energy Expenditure with Mifflin-St Jeor
+- Core Formula: `TDEE = BMR × Activity Multiplier  (Mifflin-St Jeor)`
+- Description: Calculate your BMR with the Mifflin-St Jeor equation and apply an activity multiplier to get your TDEE — your total daily calorie burn.
+### Sleep Time Calculator (Health & Fitness)
+- URL: https://thecalcpro.com/solvers/sleep-calculator
+- Subtitle: Optimal Sleep Cycle Finder
+- Core Formula: `Wake Time = Bedtime + 15 min + (90 min × N cycles)`
+- Description: Calculate the perfect time to go to bed or wake up. Optimize your 90-minute sleep cycles to wake up feeling refreshed and eliminate morning grogginess.
+### FIRE Calculator (Finance)
+- URL: https://thecalcpro.com/solvers/fire-calculator
+- Subtitle: Compound Interest & Early Retirement Planner
+- Core Formula: `FIRE Number = Annual Expenses × 25  (4% Safe Withdrawal Rate)`
+- Description: Plan early retirement with our free FIRE calculator. Project compound growth, apply the 4% safe withdrawal rate and find your FI number.
+### D&D 5e HP Calculator (Gaming & Tabletop)
+- URL: https://thecalcpro.com/solvers/dnd-5e-hp-calculator
+- Subtitle: Hit Points, Multiclassing & Hit Dice Breakdown
+- Core Formula: `Max HP = (Hit Die + CON) + Σ[(Avg/Roll + CON) + Feat Bonuses]`
+- Description: Calculate D&D 5e max hit points using fixed, rolled or mean Hit Dice, with multiclassing, CON modifier, Tough feat and Hill Dwarf bonuses.
+## 3. Step-by-Step Tutorials & Reference Guides
+### New Free Online Calculators on TheCalcPro: D&D 5e HP, FIRE, Sleep, TDEE & Engineering Tools
+- URL: https://thecalcpro.com/blog/new-free-online-calculators-2026
+- Category: Updates | Published: 2026-12-01
+- Summary: Explore TheCalcPro’s newest free client-side calculators: D&D 5e HP, FIRE Early Retirement, Sleep Cycle, TDEE, Cash-on-Cash Return, Solar, Concrete & NEC Load.
+- Topics Covered: 1. D&D 5e HP Calculator (Gaming & Tabletop); 2. FIRE & Cash-on-Cash Return Calculators (Finance); 3. Sleep Time & TDEE Calculators (Health & Fitness); 4. Solar, Electrical & Concrete Engineering Tools
+### How to Calculate HP in D&D 5e: Level 1, Fixed Average vs. Rolling & Multiclassing
+- URL: https://thecalcpro.com/blog/how-to-calculate-dnd-5e-hp
+- Category: Gaming & Utility | Published: 2026-12-01
+- Summary: Learn the official D&D 5e Hit Points rules for Level 1, fixed average vs. rolled Hit Dice, negative CON modifiers, Tough feat, and multiclass builds.
+- Topics Covered: Level 1 Hit Points: Always Maximum; Levels 2+: Fixed Average vs. Rolling Hit Dice; Retroactive Constitution Increases, Tough & Hill Dwarf; Multiclassing & Negative CON Rules
+### Calculus Solver Guide: Derivatives, Definite Integrals, Limits & Partial Derivatives
+- URL: https://thecalcpro.com/blog/calculus-solver-derivatives-integrals-limits-guide
+- Category: Calculus | Published: 2026-12-01
+- Summary: Master symbolic derivatives, definite integrals, limits, and partial derivatives with step-by-step rules and free online calculus calculators.
+- Topics Covered: Symbolic Derivatives (Power, Product, Quotient & Chain Rules); Definite Integrals & the Fundamental Theorem of Calculus; Limits, Continuity & L’Hôpital’s Rule; Partial Derivatives, Critical Points & Inflection Points
+### Algebra Solver Guide: Linear, Quadratic & Rational Equations Step by Step
+- URL: https://thecalcpro.com/blog/algebra-solver-linear-quadratic-rational-equations
+- Category: Algebra | Published: 2026-12-01
+- Summary: Solve linear equations, quadratic equations with discriminant analysis, and rational equations step by step with TheCalcPro’s free Algebra Solver.
+- Topics Covered: Solving Single-Variable Linear Equations; Quadratic Equations, Vertex Form & the Discriminant; Rational & Absolute Value Equations: Catching Extraneous Roots; Simultaneous Linear Systems (2×2 and 3×3)
+### Statistics Guide: Mean, Median, Standard Deviation, RSD & Confidence Intervals
+- URL: https://thecalcpro.com/blog/statistics-standard-deviation-rsd-t-test-guide
+- Category: Statistics | Published: 2026-12-01
+- Summary: Understand sample vs. population standard deviation, Relative Standard Deviation (RSD), z-scores, and confidence intervals with free online statistics tools.
+- Topics Covered: Central Tendency: Mean vs. Median vs. Mode; Sample (s) vs. Population (σ) Standard Deviation; Relative Standard Deviation (RSD / Coefficient of Variation); Z-Scores, Confidence Intervals & Student’s t-Tests
+### Everyday Math Formulas: Percentage Difference vs. Change, Simple Interest & Cone Volume
+- URL: https://thecalcpro.com/blog/percentage-difference-simple-interest-cone-volume-guide
+- Category: Everyday Math | Published: 2026-12-01
+- Summary: Learn the exact difference between percentage difference and percentage change, plus simple interest and right circular cone volume formulas.
+- Topics Covered: Percentage Difference vs. Percentage Change (When to Use Which); Simple Interest vs. Compound Interest (I = Prt); Right Circular Cone Volume, Slant Height & Surface Area

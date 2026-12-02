@@ -9,7 +9,7 @@ export const Route = createFileRoute('/trigonometry')({
       {
         name: 'description',
         content:
-          'Free Trigonometry Calculator Online. Compute sin, cos, tan, csc, sec, cot and inverse trig functions (arcsin, arccos, arctan) in degrees or radians with unit circle.',
+          'Free trigonometry calculator. Compute sin, cos, tan, csc, sec, cot and inverse trig functions in degrees or radians with an interactive unit circle.',
       },
       {
         name: 'keywords',
@@ -17,6 +17,9 @@ export const Route = createFileRoute('/trigonometry')({
           'trigonometry calculator, trigonometry solver, sin cos tan calculator, unit circle calculator, inverse trig calculator, SOH CAH TOA calculator, radian to degree converter',
       },
       { property: 'og:title', content: 'Trigonometry Calculator Online (Free) — Sin, Cos, Tan | TheCalcPro' },
+      { property: 'og:description', content: 'Free trigonometry calculator. Compute sin, cos, tan, csc, sec, cot and inverse trig functions in degrees or radians with an interactive unit circle.' },
+      { name: 'twitter:title', content: 'Trigonometry Calculator Online (Free) — Sin, Cos, Tan | TheCalcPro' },
+      { name: 'twitter:description', content: 'Free trigonometry calculator. Compute sin, cos, tan, csc, sec, cot and inverse trig functions in degrees or radians with an interactive unit circle.' },
       { property: 'og:url', content: 'https://thecalcpro.com/trigonometry' },
       { name: 'robots', content: 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1' },
     ],

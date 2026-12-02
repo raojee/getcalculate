@@ -9,7 +9,7 @@ export const Route = createFileRoute('/grapher')({
       {
         name: 'description',
         content:
-          'Free Graphing Calculator Online & Function Graph Plotter. Draw functions online, plot multiple equations simultaneously, detect asymptotes, and explore domain & range in 2D.',
+          'Free online graphing calculator and function plotter. Plot multiple equations at once, detect asymptotes, and explore domain and range in 2D.',
       },
       {
         name: 'keywords',
@@ -17,6 +17,7 @@ export const Route = createFileRoute('/grapher')({
           'graphing calculator, graphing calculator online, function graph plotter, graph plotter, graph drawer, draw function online, graph of function calculator, online graphing calculator, graphical calculator, graphing website, graph check',
       },
       { property: 'og:title', content: 'Graphing Calculator Online (Free) — Function Graph Plotter | TheCalcPro' },
+      { name: 'twitter:description', content: 'Free online graphing calculator and function plotter. Plot multiple equations at once, detect asymptotes, and explore domain and range in 2D.' },
       {
         property: 'og:description',
         content:

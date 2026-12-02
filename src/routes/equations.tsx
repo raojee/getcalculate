@@ -9,7 +9,7 @@ export const Route = createFileRoute('/equations')({
       {
         name: 'description',
         content:
-          'Free System of Equations Solver & Simultaneous Equations Calculator. Solve linear systems (2x2, 3x3) step by step using elimination, substitution, and matrix methods.',
+          'Free system of equations solver. Solve 2x2 and 3x3 linear systems step by step using elimination, substitution and matrix methods.',
       },
       {
         name: 'keywords',
@@ -17,6 +17,9 @@ export const Route = createFileRoute('/equations')({
           'system of equations solver, solving equations solver, equation solver, simultaneous equations calculator, linear equations solver, substitution method calculator, elimination method calculator',
       },
       { property: 'og:title', content: 'System of Equations Solver — Step-by-Step Solutions | TheCalcPro' },
+      { property: 'og:description', content: 'Free system of equations solver. Solve 2x2 and 3x3 linear systems step by step using elimination, substitution and matrix methods.' },
+      { name: 'twitter:title', content: 'System of Equations Solver — Step-by-Step Solutions | TheCalcPro' },
+      { name: 'twitter:description', content: 'Free system of equations solver. Solve 2x2 and 3x3 linear systems step by step using elimination, substitution and matrix methods.' },
       { property: 'og:url', content: 'https://thecalcpro.com/equations' },
       { name: 'robots', content: 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1' },
     ],

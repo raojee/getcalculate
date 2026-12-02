@@ -9,6 +9,7 @@ const FOOTER_LINKS = {
     { label: 'Calculus', to: '/calculus' },
     { label: 'Graphing', to: '/grapher' },
     { label: 'Statistics', to: '/statistics' },
+    { label: 'Probability', to: '/probability' },
   ],
   Resources: [
     { label: 'Geometry', to: '/geometry' },

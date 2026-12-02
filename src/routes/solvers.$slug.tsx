@@ -42,6 +42,8 @@ export const Route = createFileRoute('/solvers/$slug')({
         { property: 'og:title', content: `${baseTitle} | TheCalcPro` },
         { property: 'og:description', content: loaderData?.description || '' },
         { property: 'og:url', content: `https://thecalcpro.com/solvers/${loaderData?.slug || ''}` },
+        { name: 'twitter:title', content: fullTitle },
+        { name: 'twitter:description', content: loaderData?.description || '' },
         { name: 'robots', content: 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1' },
       ],
     }
@@ -162,9 +164,12 @@ function SolverPageComponent() {
               <span className="text-amber truncate">{solver.title}</span>
            </div>
 
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center gap-3">
              <span className="px-4 py-1 rounded-full bg-amber/10 text-amber text-[10px] font-black uppercase tracking-widest border border-amber/20">
                {solver.category}
+             </span>
+             <span className="text-[11px] font-semibold" style={{ color: 'var(--text-muted)' }}>
+               Reviewed by <Link to="/about" className="underline hover:text-amber transition-colors">TheCalcPro Math &amp; Engineering Team</Link> · <time dateTime="2026-12-01">Updated Dec 2026</time>
              </span>
           </div>
           <h1 className="text-5xl sm:text-7xl font-black tracking-tight leading-[0.9]" style={{ color: 'var(--text-primary)' }}>

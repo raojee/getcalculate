@@ -10,7 +10,12 @@ export const Route = createFileRoute('/')({
   head: () => ({
     meta: [
       { title: 'TheCalcPro — Free Online Math Solver & Calculator Platform' },
-      { name: 'description', content: 'TheCalcPro is a free all-in-one online math solver platform with step-by-step Calculus Solver, Algebra Solver, Scientific Calculator, and interactive graphing — 100% client-side.' },
+      { name: 'description', content: 'TheCalcPro is a free all-in-one math solver with step-by-step Calculus and Algebra Solvers, a Scientific Calculator and graphing — 100% client-side.' },
+      { property: 'og:title', content: 'TheCalcPro — Free Online Math Solver & Calculator Platform' },
+      { property: 'og:description', content: 'TheCalcPro is a free all-in-one math solver with step-by-step Calculus and Algebra Solvers, a Scientific Calculator and graphing — 100% client-side.' },
+      { property: 'og:url', content: 'https://thecalcpro.com' },
+      { name: 'twitter:title', content: 'TheCalcPro — Free Online Math Solver & Calculator Platform' },
+      { name: 'twitter:description', content: 'TheCalcPro is a free all-in-one math solver with step-by-step Calculus and Algebra Solvers, a Scientific Calculator and graphing — 100% client-side.' },
     ],
   }),
   component: HomePage,
@@ -119,6 +124,16 @@ const TOOLS = [
     icon: (
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
         <polyline points="17 1 21 5 17 9" /><path d="M3 11V9a4 4 0 0 1 4-4h14" /><polyline points="7 23 3 19 7 15" /><path d="M21 13v2a4 4 0 0 1-4 4H3" />
+      </svg>
+    ),
+  },
+  {
+    to: '/probability',
+    label: 'Probability Calculator',
+    desc: 'Combinations (nCr), permutations (nPr) and factorials with step-by-step formulas.',
+    icon: (
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+        <rect x="3" y="3" width="18" height="18" rx="3" /><circle cx="8" cy="8" r="1" /><circle cx="16" cy="16" r="1" /><circle cx="12" cy="12" r="1" />
       </svg>
     ),
   },

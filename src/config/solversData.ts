@@ -305,7 +305,7 @@ export const solversData: SolverConfig[] = [
   {
     slug: 'derivative-calculator',
     formula: 'd/dx [xⁿ] = n·xⁿ⁻¹ (with product, quotient and chain rules)',
-    title: 'Step-by-Step Derivative Calculator',
+    title: 'Derivative Calculator',
     subtitle: 'Compute derivatives of any function instantly',
     description: 'Calculate derivatives using the power rule, chain rule, product rule, and quotient rule with complete step-by-step differentiation analysis.',
 
@@ -1018,20 +1018,22 @@ export const solversData: SolverConfig[] = [
     title: 'Matrix Inverse Calculator',
     subtitle: 'Find the inverse of 2x2, 3x3, and larger matrices',
     description: 'Calculate the inverse of a square matrix using the adjugate method or Gaussian elimination with step-by-step matrix row operations.',
-    overview: 'The Matrix Inverse Calculator finds the inverse matrix A⁻¹ such that A × A⁻¹ = I (the identity matrix). It checks the determinant first; if det(A) = 0, the matrix is singular and has no inverse. For 2x2 matrices, it uses the simple swap-and-negate formula. For 3x3 and larger, it uses Gauss-Jordan elimination, displaying the augmented matrix [A | I] as it performs row operations to reach [I | A⁻¹].',
+    overview: 'The Matrix Inverse Calculator computes the multiplicative inverse A⁻¹ of any invertible n×n square matrix A such that A · A⁻¹ = A⁻¹ · A = Iₙ (the identity matrix). First, the solver evaluates the determinant det(A); if det(A) = 0, the matrix is singular (non-invertible) and has linearly dependent rows or columns. For a 2×2 matrix [[a, b], [c, d]], the exact inverse is given by the closed-form formula (1 / (ad − bc)) × [[d, −b], [−c, a]]. For 3×3 and higher-order matrices, the engine supports both the classical adjugate (transpose of the cofactor matrix divided by det(A)) and Gauss–Jordan row reduction on the augmented matrix [A | I] → [I | A⁻¹], showing exact pivot scaling and row-addition steps used in linear algebra, 3D graphics transformations, and solving linear systems Ax = b via x = A⁻¹b.',
     intentKeywords: ['find inverse of 3x3 matrix step by step', 'inverse matrix calculator with steps', 'gauss jordan elimination matrix inverse', 'adjugate matrix calculator'],
     category: 'Matrix',
     type: 'matrix',
     keywords: ['matrix inverse', 'inverse matrix', 'linear algebra', 'gauss-jordan'],
     schema: { name: 'TheCalcPro Matrix Inverse Tool', description: 'Linear algebra tool for computing the inverse of a matrix.', category: 'WebApplication' },
     faqs: [
-      { question: 'How do you find the inverse of a 2x2 matrix?', answer: 'For a 2x2 matrix [[a, b], [c, d]], swap a and d, change the signs of b and c, and divide everything by the determinant (ad - bc).' },
-      { question: 'When does a matrix not have an inverse?', answer: 'A matrix does not have an inverse if its determinant is zero. Such matrices are called singular or non-invertible. Also, only square matrices (same number of rows and columns) can have an inverse.' }
+      { question: 'How do you find the inverse of a 2x2 matrix?', answer: 'For a 2×2 matrix A = [[a, b], [c, d]], first compute the determinant det(A) = ad − bc. Provided det(A) ≠ 0, swap the main diagonal entries (a and d), negate the off-diagonal entries (−b and −c), and divide every element by (ad − bc): A⁻¹ = (1 / (ad − bc)) [[d, −b], [−c, a]].' },
+      { question: 'When does a matrix not have an inverse?', answer: 'A matrix has no inverse when it is non-square (rows ≠ columns) or when its determinant equals zero (det(A) = 0). A square matrix with zero determinant is called singular or degenerate because its rows and columns are linearly dependent, collapsing space onto a lower dimension.' },
+      { question: 'What is the difference between Gauss-Jordan elimination and the adjugate method?', answer: 'The adjugate method computes every minor and cofactor to form adj(A) and divides by det(A), which is convenient symbolically for 2×2 and 3×3 matrices. Gauss-Jordan elimination augments A with the identity matrix [A | I] and applies elementary row operations until the left side becomes I, requiring O(n³) operations and scaling far better for larger matrices.' },
+      { question: 'How can I verify that my inverse matrix is correct?', answer: 'Multiply your original matrix A by the computed inverse A⁻¹. If every diagonal entry of A × A⁻¹ equals 1 and every off-diagonal entry equals 0 (forming the identity matrix I), your inverse is exact.' }
     ],
     steps: [
-      { title: 'Enter Matrix Elements', content: 'Input the values of your square matrix.' },
-      { title: 'Calculate Determinant', content: 'Verify that the determinant is non-zero so the inverse exists.' },
-      { title: 'Perform Row Operations', content: 'Use Gauss-Jordan elimination on an augmented matrix to find the inverse.' }
+      { title: 'Enter Square Matrix Elements', content: 'Select matrix dimensions (2×2 or 3×3) and enter real numeric coefficients into each row and column.' },
+      { title: 'Check Determinant Non-Singularity', content: 'Evaluate det(A) to verify det(A) ≠ 0 so a unique multiplicative inverse A⁻¹ exists.' },
+      { title: 'Apply Adjugate or Gauss-Jordan Steps', content: 'Row-reduce [A | I] to reduced row echelon form [I | A⁻¹] or divide the cofactor transpose adj(A) by det(A).' }
     ]
   },
   {
@@ -1040,20 +1042,22 @@ export const solversData: SolverConfig[] = [
     title: 'Eigenvalue Calculator',
     subtitle: 'Find eigenvalues and eigenvectors for matrices',
     description: 'Compute the characteristic polynomial, eigenvalues, and eigenvectors of square matrices for linear algebra analysis.',
-    overview: 'The Eigenvalue Calculator finds the scalars (λ) and vectors (v) such that Av = λv for a square matrix A. It calculates the characteristic equation by setting det(A - λI) = 0, finds the roots of this polynomial to get the eigenvalues, and then solves the null space equations (A - λI)v = 0 to find the corresponding eigenvectors, showing the full algebraic process.',
+    overview: 'The Eigenvalue Calculator determines the characteristic polynomial p(λ) = det(A − λI), exact or numerical eigenvalues λ, and corresponding eigenspace basis vectors v satisfying A·v = λ·v for square matrices. For a 2×2 matrix A, the characteristic equation simplifies to λ² − tr(A)λ + det(A) = 0, connecting the sum of eigenvalues directly to the matrix trace (λ₁ + λ₂ = tr(A)) and their product to the determinant (λ₁·λ₂ = det(A)). For 3×3 matrices, the solver expands the cubic characteristic polynomial, solves for real or complex conjugate roots, checks algebraic and geometric multiplicities, and performs null-space Gaussian elimination on (A − λI)v = 0—essential for matrix diagonalization (A = PDP⁻¹), differential equation stability, Markov chains, and Principal Component Analysis (PCA).',
     intentKeywords: ['find eigenvalues of 3x3 matrix', 'characteristic equation calculator', 'eigenvectors and eigenvalues calculator', 'diagonalize matrix calculator'],
     category: 'Matrix',
     type: 'matrix',
     keywords: ['eigenvalues', 'eigenvectors', 'characteristic polynomial', 'linear algebra'],
     schema: { name: 'TheCalcPro Eigenvalue Engine', description: 'Linear algebra solver for finding eigenvalues and eigenvectors.', category: 'WebApplication' },
     faqs: [
-      { question: 'What are eigenvalues and eigenvectors?', answer: 'An eigenvector is a non-zero vector that changes only in scale (not direction) when a linear transformation (matrix A) is applied to it. The scale factor is the eigenvalue. Mathematically, Av = λv.' },
-      { question: 'How do you find the characteristic equation?', answer: 'The characteristic equation is found by subtracting λ from the main diagonal of the matrix A (giving A - λI), calculating the determinant of that new matrix, and setting it to zero.' }
+      { question: 'What are eigenvalues and eigenvectors?', answer: 'An eigenvector v is a non-zero vector whose direction remains unchanged (up to sign reversal) when multiplied by a square matrix A; it is only stretched or compressed by a scalar factor λ called the eigenvalue, satisfying Av = λv.' },
+      { question: 'How do you find the characteristic equation of a matrix?', answer: 'Subtract the scalar variable λ from every entry on the main diagonal of A to form (A − λI), compute its determinant det(A − λI), and set the resulting polynomial equal to zero. For a 2×2 matrix, this gives λ² − trace(A)λ + det(A) = 0.' },
+      { question: 'How are trace and determinant related to eigenvalues?', answer: 'For any n×n matrix, the sum of all n eigenvalues (counting algebraic multiplicity) equals the trace of A (the sum of main-diagonal entries), and the product of all eigenvalues equals the determinant det(A).' },
+      { question: 'Can a real matrix have complex eigenvalues?', answer: 'Yes. Unsymmetric real matrices—such as 2D rotation matrices—often have characteristic polynomials with negative discriminants, producing complex conjugate eigenvalue pairs (a ± bi). Symmetric real matrices, however, are guaranteed to have exclusively real eigenvalues.' }
     ],
     steps: [
-      { title: 'Create Characteristic Matrix', content: 'Subtract λ from the diagonal elements of the matrix.' },
-      { title: 'Find Determinant', content: 'Set the determinant of the characteristic matrix to zero to form the characteristic polynomial.' },
-      { title: 'Solve for Eigenvalues', content: 'Find the roots of the polynomial (λ) and then solve for eigenvectors.' }
+      { title: 'Construct Characteristic Matrix (A − λI)', content: 'Subtract λ from each main diagonal entry of your 2×2 or 3×3 square matrix A.' },
+      { title: 'Expand Characteristic Polynomial', content: 'Compute det(A − λI) = 0 using cofactor expansion and verify trace and determinant invariants.' },
+      { title: 'Solve Roots & Null Space Eigenvectors', content: 'Find all roots λ of the polynomial and solve the homogeneous linear system (A − λI)v = 0 for each eigenvector.' }
     ]
   },
   {
@@ -1484,7 +1488,7 @@ export const solversData: SolverConfig[] = [
     formula: 'TDEE = BMR × Activity Multiplier  (Mifflin-St Jeor)',
     title: 'TDEE Calculator',
     subtitle: 'Total Daily Energy Expenditure with Mifflin-St Jeor',
-    description: 'Calculate BMR using the Mifflin-St Jeor equation and multiply by your NEAT activity multiplier to get TDEE — your total daily calorie burn for weight management.',
+    description: 'Calculate your BMR with the Mifflin-St Jeor equation and apply an activity multiplier to get your TDEE — your total daily calorie burn.',
 
     overview:
       'The TDEE Calculator uses the Mifflin-St Jeor equation — the most accurate '
@@ -1602,7 +1606,7 @@ export const solversData: SolverConfig[] = [
     formula: 'FIRE Number = Annual Expenses × 25  (4% Safe Withdrawal Rate)',
     title: 'FIRE Calculator',
     subtitle: 'Compound Interest & Early Retirement Planner',
-    description: 'Plan your early retirement with our free FIRE calculator. Project compound interest, calculate your 4% safe withdrawal rate, and find your financial independence number.',
+    description: 'Plan early retirement with our free FIRE calculator. Project compound growth, apply the 4% safe withdrawal rate and find your FI number.',
     overview: 'The FIRE Calculator projects year-over-year portfolio growth using future value annuity math to pinpoint the exact crossover year when your investments can safely sustain your target annual retirement income indefinitely.',
     intentKeywords: [
       'FIRE calculator',
@@ -1637,7 +1641,7 @@ export const solversData: SolverConfig[] = [
     formula: 'Max HP = (Hit Die + CON) + Σ[(Avg/Roll + CON) + Feat Bonuses]',
     title: 'D&D 5e HP Calculator',
     subtitle: 'Hit Points, Multiclassing & Hit Dice Breakdown',
-    description: 'Calculate your D&D 5e character maximum hit points with fixed average, rolled, or true mean Hit Dice, multiclassing, CON modifier, Tough feat, and Hill Dwarf bonuses.',
+    description: 'Calculate D&D 5e max hit points using fixed, rolled or mean Hit Dice, with multiclassing, CON modifier, Tough feat and Hill Dwarf bonuses.',
     overview: 'The D&D 5e HP Calculator computes exact maximum hit points using official 5th Edition Player’s Handbook rules. Level 1 always grants the maximum Hit Die value plus your Constitution modifier, while levels 2 and above use either the official fixed average ((Die ÷ 2) + 1), individual rolled dice, or the mathematical mean—always guaranteeing at least 1 HP gained per level before feat and lineage bonuses such as Tough (+2/level), Hill Dwarf Dwarven Toughness (+1/level), and Draconic Resilience (+1/Sorcerer level).',
     intentKeywords: [
       'dnd 5e hp calculator',
